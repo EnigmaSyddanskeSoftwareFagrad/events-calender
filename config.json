@@ -2,10 +2,11 @@
   "organization": {
     "name": "ENIGMA",
     "location": "Softwarezonen (Ø20-604b-1)",
-    "email": "enigma@org.sdu.dk"
+    "email": "enigma@org.sdu.dk",
+    "application": "https://forms.gle/zCE3X84ZixwUi9QSA"
   },
   "timezone": "Europe/Copenhagen",
-  "calendarUrl": "https://calendar.google.com",
+  "calendarUrl": "events.ics",
   "socials": [
     {
       "id": "discord",

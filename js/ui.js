@@ -33,18 +33,27 @@ export function renderTopbarButtons(container, config) {
     })
     .join('');
 
-  const calHref = config.calendarUrl || 'https://calendar.google.com';
+  const absoluteIcsUrl = new URL('events.ics', window.location.href).href;
+  const webcalUrl = absoluteIcsUrl.replace(/^https?:/, 'webcal:');
+
   container.innerHTML = `
     ${socialButtons}
-    <a class="btn" id="calendar-btn" href="${escapeHtml(calHref)}" target="_blank" rel="noopener" aria-label="Calendar" title="Calendar">${ICONS.calendar}<span>Calendar</span></a>
+    <a class="btn" id="calendar-btn" href="${escapeHtml(webcalUrl)}" aria-label="Subscribe to Calendar" title="Subscribe to Calendar">${ICONS.calendar}<span>Subscribe</span></a>
   `;
 }
 
 export function renderFooter(container, organization) {
-  container.innerHTML = `
-    <span>📍 ${escapeHtml(organization.location)}</span>
-    <a href="mailto:${escapeHtml(organization.email)}">${escapeHtml(organization.email)}</a>
-  `;
+  const parts = [];
+  if (organization?.email) {
+    parts.push(`<a href="mailto:${escapeHtml(organization.email)}">${escapeHtml(organization.email)}</a>`);
+  }
+    if (organization?.location) {
+    parts.push(`<span>📍 ${escapeHtml(organization.location)}</span>`);
+  }
+  if (organization?.application) {
+    parts.push(`<a href="${escapeHtml(organization.application)}">Apply to the board</a>`);
+  }
+  container.innerHTML = parts.join('\n    ');
 }
 
 export function renderEventMedia(container, ev) {
@@ -171,7 +180,7 @@ export function renderSpotlight(mediaEl, detailsEl, ev, todayISO) {
     ${
       ev.signupUrl
         ? `<div class="spotlight-actions">
-            <a class="btn btn-primary" href="${escapeHtml(ev.signupUrl)}" target="_blank" rel="noopener">🔗 More info / Sign up</a>
+            <a class="btn btn-primary" href="${escapeHtml(ev.signupUrl)}" target="_blank" rel="noopener">Sign up</a>
           </div>`
         : ''
     }

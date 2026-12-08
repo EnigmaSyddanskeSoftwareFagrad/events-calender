@@ -1,0 +1,121 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ENIGMA//Events Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:ENIGMA Events
+X-WR-TIMEZONE:Europe/Copenhagen
+BEGIN:VTIMEZONE
+TZID:Europe/Copenhagen
+X-LIC-LOCATION:Europe/Copenhagen
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:enigma-0357702a0aae8c222e544094@org.sdu.dk
+DTSTAMP:20261208T185041Z
+DTSTART;TZID=Europe/Copenhagen:20261007T160000
+DTEND;TZID=Europe/Copenhagen:20261007T200000
+SUMMARY:Board Game Café x IDA
+DESCRIPTION:Dinner\, snacks\, and board games in Softwarezonen in collabora
+ tion with IDA.\n\nBring your fellow students for an evening packed with cl
+ assic and modern board games\, dinner\, and snacks sponsored by IDA. All s
+ oftware students are welcome.\n\nCollaborators: IDA
+LOCATION:Softwarezonen
+CATEGORIES:Social
+END:VEVENT
+BEGIN:VEVENT
+UID:enigma-88e29ff71a28b4c5d5511e71@org.sdu.dk
+DTSTAMP:20261208T185041Z
+DTSTART;TZID=Europe/Copenhagen:20261110T120000
+DTEND;TZID=Europe/Copenhagen:20261110T140000
+SUMMARY:Integrating LLMs in Workflows x IDA
+DESCRIPTION:Academic workshop on practical use and integration of LLMs in d
+ evelopment workflows.\n\nTechnical talk and hands-on workshop in collabora
+ tion with IDA focusing on how modern language models can be integrated saf
+ ely and effectively into software workflows. Dinner and snacks included.\n
+ \nCollaborators: IDA
+LOCATION:SDU Odense
+CATEGORIES:Academic workshop
+END:VEVENT
+BEGIN:VEVENT
+UID:enigma-ea447011a1bf64e8aa04022a@org.sdu.dk
+DTSTAMP:20261208T185041Z
+DTSTART;TZID=Europe/Copenhagen:20261113T160000
+DTEND;TZID=Europe/Copenhagen:20261115T150000
+SUMMARY:Game Jam with Spiltek
+DESCRIPTION:Week 46 weekend game jam where teams build games from scratch w
+ ith prizes and food.\n\nA full weekend of creativity\, coding\, and game d
+ evelopment together with Spiltek\, IDA\, and PROSA. Join with or without a
+  team\, build a game over the weekend\, and compete for prizes.\n\nCollabo
+ rators: Spiltek\, IDA\, PROSA
+LOCATION:Softwarezonen
+CATEGORIES:Academic & Social
+END:VEVENT
+BEGIN:VEVENT
+UID:enigma-118db012560487a46b750111@org.sdu.dk
+DTSTAMP:20261208T185041Z
+DTSTART;TZID=Europe/Copenhagen:20261121T130000
+DTEND;TZID=Europe/Copenhagen:20261121T210000
+SUMMARY:Dungeons & Dragons – One Shot
+DESCRIPTION:Full-day adventure with dice and pizza for both beginners and e
+ xperienced players.\n\nDive into a ready-to-play D&D one-shot adventure le
+ d by Enigma's DMs. Pre-generated characters are available\, pizza is serve
+ d for dinner\, and both newcomers and veterans are welcome.
+LOCATION:Softwarezonen
+CATEGORIES:Social
+END:VEVENT
+BEGIN:VEVENT
+UID:enigma-19764a2cf06db778eb87275d@org.sdu.dk
+DTSTAMP:20261208T185041Z
+DTSTART;TZID=Europe/Copenhagen:20261126T190000
+DTEND;TZID=Europe/Copenhagen:20261126T233000
+SUMMARY:Karaoke at Studenterhuset
+DESCRIPTION:Sing along or cheer from the bar at Enigma's karaoke night at S
+ tudenterhuset.\n\nA festive Thursday evening at Studenterhuset where we wa
+ rm up our vocal cords and hang out across all semesters with drink tickets
+  and great vibes.\n\nSignup: https://enigma.nemtilmeld.dk/19/
+LOCATION:Studenterhuset Odense
+CATEGORIES:Social
+URL:https://enigma.nemtilmeld.dk/19/
+END:VEVENT
+BEGIN:VEVENT
+UID:enigma-aa688594f6e676e0afda4739@org.sdu.dk
+DTSTAMP:20261208T185041Z
+DTSTART;TZID=Europe/Copenhagen:20261210T160000
+DTEND;TZID=Europe/Copenhagen:20261210T200000
+SUMMARY:Board Game Café
+DESCRIPTION:A cozy December evening with board games\, dinner\, and snacks 
+ before exam prep.\n\nEnigma invites all software students to a relaxed eve
+ ning of board games\, card games\, dinner\, and snacks in Softwarezonen. B
+ ring your study group or drop by solo.\n\nCollaborators: IDA
+LOCATION:Softwarezonen
+CATEGORIES:Social
+END:VEVENT
+BEGIN:VEVENT
+UID:enigma-057d8649da1d1091dc12d754@org.sdu.dk
+DTSTAMP:20261208T185041Z
+DTSTART;TZID=Europe/Copenhagen:20270129T173000
+DTEND;TZID=Europe/Copenhagen:20270129T235900
+SUMMARY:Christmas Party (Julefrokost)
+DESCRIPTION:Annual Christmas party with dinner\, gift exchange\, prizes\, a
+ nd celebration across all years.\n\nAs tradition goes\, we wrap up the fal
+ l semester with Enigma's big Christmas party at Nedenunder in collaboratio
+ n with IDA and Bankdata. Look forward to great food\, pakkeleg\, prizes\, 
+ and a party with the whole program.\n\nCollaborators: IDA\, Bankdata
+LOCATION:Nedenunder
+CATEGORIES:Social
+END:VEVENT
+END:VCALENDAR

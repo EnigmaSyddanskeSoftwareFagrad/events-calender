@@ -1,39 +1,3 @@
-export const DEFAULT_CONFIG = {
-  organization: {
-    name: 'ENIGMA',
-    location: 'Softwarezonen (Ø20-604b-1)',
-    email: 'enigma@org.sdu.dk',
-  },
-  timezone: 'Europe/Copenhagen',
-  calendarUrl: 'https://calendar.google.com',
-  socials: [
-    {
-      id: 'discord',
-      name: 'Discord',
-      handle: 'discord.gg/5t9FZAS',
-      url: 'https://discord.gg/5t9FZAS',
-    },
-    {
-      id: 'facebook',
-      name: 'Facebook',
-      handle: 'fb.me/EnigmaSSF',
-      url: 'https://fb.me/EnigmaSSF',
-    },
-    {
-      id: 'linkedin',
-      name: 'LinkedIn',
-      handle: 'Enigma - SDU',
-      url: 'https://www.linkedin.com/company/enigma-sdu',
-    },
-    {
-      id: 'github',
-      name: 'GitHub',
-      handle: 'EnigmaSyddanskeSoftwareFagrad',
-      url: 'https://github.com/EnigmaSyddanskeSoftwareFagrad',
-    },
-  ],
-};
-
 async function readJsonFile(url) {
   try {
     const res = await fetch(`${url}${url.includes('?') ? '&' : '?'}v=${Date.now()}`, {
@@ -64,10 +28,9 @@ export async function loadSiteData() {
   ]);
 
   const config = {
-    ...DEFAULT_CONFIG,
     ...(rawConfig || {}),
-    organization: { ...DEFAULT_CONFIG.organization, ...(rawConfig?.organization || {}) },
-    socials: Array.isArray(rawConfig?.socials) ? rawConfig.socials : DEFAULT_CONFIG.socials,
+    organization: rawConfig?.organization || {},
+    socials: Array.isArray(rawConfig?.socials) ? rawConfig.socials : [],
   };
 
   return {
