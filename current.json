@@ -1,19 +1,6 @@
 {
   "events": [
     {
-      "title": "Dungeons & Dragons – One Shot",
-      "date": "2026-11-21",
-      "startTime": "13:00",
-      "endTime": "21:00",
-      "location": "Softwarezonen",
-      "category": "Social",
-      "collaborators": [],
-      "summary": "Full-day adventure with dice and pizza for both beginners and experienced players.",
-      "description": "Dive into a ready-to-play D&D one-shot adventure led by Enigma's DMs. Pre-generated characters are available, pizza is served for dinner, and both newcomers and veterans are welcome.",
-      "image": null,
-      "signupUrl": null
-    },
-    {
       "title": "Karaoke at Studenterhuset",
       "date": "2026-11-26",
       "startTime": "19:00",
