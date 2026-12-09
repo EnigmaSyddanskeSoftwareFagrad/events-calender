@@ -1,24 +1,6 @@
 {
   "events": [
     {
-      "title": "Game Jam with Spiltek",
-      "date": "2026-11-13",
-      "endDate": "2026-11-15",
-      "startTime": "16:00",
-      "endTime": "15:00",
-      "location": "Softwarezonen",
-      "category": "Academic & Social",
-      "collaborators": [
-        "Spiltek",
-        "IDA",
-        "PROSA"
-      ],
-      "summary": "Week 46 weekend game jam where teams build games from scratch with prizes and food.",
-      "description": "A full weekend of creativity, coding, and game development together with Spiltek, IDA, and PROSA. Join with or without a team, build a game over the weekend, and compete for prizes.",
-      "image": null,
-      "signupUrl": null
-    },
-    {
       "title": "Dungeons & Dragons – One Shot",
       "date": "2026-11-21",
       "startTime": "13:00",
