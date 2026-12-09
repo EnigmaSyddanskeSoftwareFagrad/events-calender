@@ -1,21 +1,6 @@
 {
   "events": [
     {
-      "title": "Integrating LLMs in Workflows x IDA",
-      "date": "2026-11-10",
-      "startTime": "12:00",
-      "endTime": "14:00",
-      "location": "SDU Odense",
-      "category": "Academic workshop",
-      "collaborators": [
-        "IDA"
-      ],
-      "summary": "Academic workshop on practical use and integration of LLMs in development workflows.",
-      "description": "Technical talk and hands-on workshop in collaboration with IDA focusing on how modern language models can be integrated safely and effectively into software workflows. Dinner and snacks included.",
-      "image": null,
-      "signupUrl": null
-    },
-    {
       "title": "Game Jam with Spiltek",
       "date": "2026-11-13",
       "endDate": "2026-11-15",
