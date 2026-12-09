@@ -1,19 +1,6 @@
 {
   "events": [
     {
-      "title": "Karaoke at Studenterhuset",
-      "date": "2026-11-26",
-      "startTime": "19:00",
-      "endTime": "23:30",
-      "location": "Studenterhuset Odense",
-      "category": "Social",
-      "collaborators": [],
-      "summary": "Sing along or cheer from the bar at Enigma's karaoke night at Studenterhuset.",
-      "description": "A festive Thursday evening at Studenterhuset where we warm up our vocal cords and hang out across all semesters with drink tickets and great vibes.",
-      "image": null,
-      "signupUrl": "https://enigma.nemtilmeld.dk/19/"
-    },
-    {
       "title": "Board Game Café",
       "date": "2026-12-10",
       "startTime": "16:00",
