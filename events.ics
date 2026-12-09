@@ -24,22 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:enigma-19764a2cf06db778eb87275d@org.sdu.dk
-DTSTAMP:20261209T000742Z
-DTSTART;TZID=Europe/Copenhagen:20261126T190000
-DTEND;TZID=Europe/Copenhagen:20261126T233000
-SUMMARY:Karaoke at Studenterhuset
-DESCRIPTION:Sing along or cheer from the bar at Enigma's karaoke night at S
- tudenterhuset.\n\nA festive Thursday evening at Studenterhuset where we wa
- rm up our vocal cords and hang out across all semesters with drink tickets
-  and great vibes.\n\nSignup: https://enigma.nemtilmeld.dk/19/
-LOCATION:Studenterhuset Odense
-CATEGORIES:Social
-URL:https://enigma.nemtilmeld.dk/19/
-END:VEVENT
-BEGIN:VEVENT
 UID:enigma-aa688594f6e676e0afda4739@org.sdu.dk
-DTSTAMP:20261209T000742Z
+DTSTAMP:20261209T000746Z
 DTSTART;TZID=Europe/Copenhagen:20261210T160000
 DTEND;TZID=Europe/Copenhagen:20261210T200000
 SUMMARY:Board Game Café
@@ -52,7 +38,7 @@ CATEGORIES:Social
 END:VEVENT
 BEGIN:VEVENT
 UID:enigma-057d8649da1d1091dc12d754@org.sdu.dk
-DTSTAMP:20261209T000742Z
+DTSTAMP:20261209T000746Z
 DTSTART;TZID=Europe/Copenhagen:20270129T173000
 DTEND;TZID=Europe/Copenhagen:20270129T235900
 SUMMARY:Christmas Party (Julefrokost)
