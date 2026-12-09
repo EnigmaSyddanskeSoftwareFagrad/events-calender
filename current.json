@@ -1,26 +1,15 @@
 {
   "events": [
     {
-      "title": "Board Game Café x IDA",
-      "date": "2026-10-07",
-      "startTime": "16:00",
-      "endTime": "20:00",
-      "location": "Softwarezonen",
-      "category": "Social",
-      "collaborators": ["IDA"],
-      "summary": "Dinner, snacks, and board games in Softwarezonen in collaboration with IDA.",
-      "description": "Bring your fellow students for an evening packed with classic and modern board games, dinner, and snacks sponsored by IDA. All software students are welcome.",
-      "image": null,
-      "signupUrl": null
-    },
-    {
       "title": "Integrating LLMs in Workflows x IDA",
       "date": "2026-11-10",
       "startTime": "12:00",
       "endTime": "14:00",
       "location": "SDU Odense",
       "category": "Academic workshop",
-      "collaborators": ["IDA"],
+      "collaborators": [
+        "IDA"
+      ],
       "summary": "Academic workshop on practical use and integration of LLMs in development workflows.",
       "description": "Technical talk and hands-on workshop in collaboration with IDA focusing on how modern language models can be integrated safely and effectively into software workflows. Dinner and snacks included.",
       "image": null,
@@ -34,7 +23,11 @@
       "endTime": "15:00",
       "location": "Softwarezonen",
       "category": "Academic & Social",
-      "collaborators": ["Spiltek", "IDA", "PROSA"],
+      "collaborators": [
+        "Spiltek",
+        "IDA",
+        "PROSA"
+      ],
       "summary": "Week 46 weekend game jam where teams build games from scratch with prizes and food.",
       "description": "A full weekend of creativity, coding, and game development together with Spiltek, IDA, and PROSA. Join with or without a team, build a game over the weekend, and compete for prizes.",
       "image": null,
@@ -73,7 +66,9 @@
       "endTime": "20:00",
       "location": "Softwarezonen",
       "category": "Social",
-      "collaborators": ["IDA"],
+      "collaborators": [
+        "IDA"
+      ],
       "summary": "A cozy December evening with board games, dinner, and snacks before exam prep.",
       "description": "Enigma invites all software students to a relaxed evening of board games, card games, dinner, and snacks in Softwarezonen. Bring your study group or drop by solo.",
       "image": null,
@@ -86,7 +81,10 @@
       "endTime": "23:59",
       "location": "Nedenunder",
       "category": "Social",
-      "collaborators": ["IDA", "Bankdata"],
+      "collaborators": [
+        "IDA",
+        "Bankdata"
+      ],
       "summary": "Annual Christmas party with dinner, gift exchange, prizes, and celebration across all years.",
       "description": "As tradition goes, we wrap up the fall semester with Enigma's big Christmas party at Nedenunder in collaboration with IDA and Bankdata. Look forward to great food, pakkeleg, prizes, and a party with the whole program.",
       "image": null,
