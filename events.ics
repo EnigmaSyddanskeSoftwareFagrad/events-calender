@@ -24,21 +24,8 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:enigma-118db012560487a46b750111@org.sdu.dk
-DTSTAMP:20261209T000737Z
-DTSTART;TZID=Europe/Copenhagen:20261121T130000
-DTEND;TZID=Europe/Copenhagen:20261121T210000
-SUMMARY:Dungeons & Dragons – One Shot
-DESCRIPTION:Full-day adventure with dice and pizza for both beginners and e
- xperienced players.\n\nDive into a ready-to-play D&D one-shot adventure le
- d by Enigma's DMs. Pre-generated characters are available\, pizza is serve
- d for dinner\, and both newcomers and veterans are welcome.
-LOCATION:Softwarezonen
-CATEGORIES:Social
-END:VEVENT
-BEGIN:VEVENT
 UID:enigma-19764a2cf06db778eb87275d@org.sdu.dk
-DTSTAMP:20261209T000737Z
+DTSTAMP:20261209T000742Z
 DTSTART;TZID=Europe/Copenhagen:20261126T190000
 DTEND;TZID=Europe/Copenhagen:20261126T233000
 SUMMARY:Karaoke at Studenterhuset
@@ -52,7 +39,7 @@ URL:https://enigma.nemtilmeld.dk/19/
 END:VEVENT
 BEGIN:VEVENT
 UID:enigma-aa688594f6e676e0afda4739@org.sdu.dk
-DTSTAMP:20261209T000737Z
+DTSTAMP:20261209T000742Z
 DTSTART;TZID=Europe/Copenhagen:20261210T160000
 DTEND;TZID=Europe/Copenhagen:20261210T200000
 SUMMARY:Board Game Café
@@ -65,7 +52,7 @@ CATEGORIES:Social
 END:VEVENT
 BEGIN:VEVENT
 UID:enigma-057d8649da1d1091dc12d754@org.sdu.dk
-DTSTAMP:20261209T000737Z
+DTSTAMP:20261209T000742Z
 DTSTART;TZID=Europe/Copenhagen:20270129T173000
 DTEND;TZID=Europe/Copenhagen:20270129T235900
 SUMMARY:Christmas Party (Julefrokost)
